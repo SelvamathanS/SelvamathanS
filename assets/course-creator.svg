@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" role="img" aria-labelledby="t d">
+<title id="t">AI COURSE CREATOR</title><desc id="d">Portfolio artwork for AI COURSE CREATOR, MULTIMODAL CONTENT GENERATION.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#141A32"/><stop offset="1" stop-color="#090D1B"/></linearGradient><linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#54F2D2" stop-opacity=".05"/><stop offset="1" stop-color="#54F2D2" stop-opacity=".3"/></linearGradient><filter id="blur"><feGaussianBlur stdDeviation="14"/></filter></defs>
+<rect width="640" height="250" rx="20" fill="url(#bg)"/><path d="M0 206Q170 165 325 220T640 180V250H0Z" fill="url(#shine)"/><circle cx="493" cy="117" r="78" fill="#54F2D2" opacity=".08" filter="url(#blur)"/>
+<path d="M24 24H616V226H24Z" fill="none" stroke="#46506F" stroke-opacity=".5" stroke-dasharray="4 9" rx="16"/>
+<text x="48" y="60" fill="#54F2D2" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="3">PROJECT / 01</text>
+<text x="48" y="117" fill="#F7F7FF" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="800">AI COURSE CREATOR</text>
+<text x="48" y="150" fill="#AAB4D0" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="1.1">MULTIMODAL CONTENT GENERATION</text>
+<path d="M48 180H265" stroke="#54F2D2" stroke-width="3" stroke-linecap="round"/>
+<rect x="420" y="68" width="90" height="110" rx="10" fill="none" stroke="#54F2D2" stroke-width="3"/><path d="M440 100H490M440 120H490M440 140H480" stroke="#54F2D2" stroke-width="3" stroke-linecap="round"/><path d="M470 50L485 35L500 50" fill="none" stroke="#FF6B9A" stroke-width="3"/>
+<circle cx="582" cy="52" r="5" fill="#54F2D2"><animate attributeName="opacity" values=".25;1;.25" dur="2.6s" repeatCount="indefinite"/></circle>
+<path d="M394 203H560" stroke="#54F2D2" stroke-width="2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" from="0" to="-56" dur="5s" repeatCount="indefinite"/></path>
+</svg>
